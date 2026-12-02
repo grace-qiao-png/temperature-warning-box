@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Warning Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/hero.jpg" alt="Temperature Warning Box">
+
+        <h1>Temperature Warning Box</h1>
+
+        <p>The Temperature Warning Box is an Arduino-based interactive device designed for fire lookouts. It uses a temperature sensor, three LED indicators, and a manual alert button to communicate changes in environmental temperature. The project explores how a simple physical interface can make environmental information easier to understand and support communication between users in a monitoring environment.</p >
+
+        <nav>
+            <a href="#what">What it is</a >
+            <a href="#who">Who it's for</a >
+            <a href="#how">How it works</a >
+            <a href="#remix">The remix</a >
+            <a href="#made">How it was made</a >
+           <a href="#source">Source on GitHub</a >
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="what">
+            <h2>What it is</h2>
+
+            <p>The Temperature Warning Box is a small wooden device that monitors changes in the surrounding temperature. It uses an Arduino, a temperature sensor, three LED indicators, and an alert button. The LEDs represent low, medium, and high temperature levels.</p >
+
+            <p>Instead of displaying numerical readings on a screen, the device communicates temperature changes through lights. Users can understand the temperature level at a glance and press the alert button to warn others nearby. The design focuses on simplicity, clear communication, and ease of use. It is a prototype for exploring physical warning interfaces.</p >
+        </section>
+
+        <section id="who">
+            <h2>Who it's for</h2>
+
+            <p>The Temperature Warning Box is designed for fire lookouts who spend long periods observing forests and monitoring environmental conditions. Their work requires attention to changes in the surrounding environment while carrying out daily tasks inside a lookout tower.</p >
+
+            <p>In this working environment, a simple visual interface can be useful because users do not need to constantly check a screen or read numerical information. The three LED indicators allow lookouts to understand changes in temperature at a glance while continuing their regular activities. The engraved labels also make the different temperature levels easy to identify.</p >
+
+            <p>The manual alert button is designed for situations where a lookout wants to attract the attention of other people nearby. By pressing the button, all three LEDs light up, creating a visible warning signal. The device explores how a simple physical interaction can support environmental awareness and communication without requiring a complicated digital interface.</p >
+
+            <figure>
+                <img src="images/lookout.jpg" alt="Fire lookout tower">
+                <figcaption>A fire lookout tower.</figcaption>
+            </figure>
+        </section>
+
+        <section id="how">
+            <h2>How it works</h2>
+
+            <p>The Temperature Warning Box works in three simple steps:</p >
+
+            <ol>
+                <li>Detect temperature. The temperature sensor continuously measures the surrounding temperature and sends the readings to the Arduino. The Arduino processes this information and compares it with the programmed temperature thresholds.</li>
+
+                <li>Display temperature levels. Three LED indicators represent low, medium, and high temperature levels. As the surrounding temperature increases, the LEDs respond accordingly. This allows users to understand temperature changes without reading numerical values on a screen.</li>
+
+                <li>Send a warning. When the user presses the alert button, all three LEDs light up to attract the attention of others nearby. This manual interaction allows users to communicate a warning when necessary.</li>
+            </ol>
+
+            <p>For the indoor demonstration, the temperature thresholds were adjusted to 14°C, 16°C, and 18°C to make the device easier to test. These values are intended for prototype testing rather than actual fire detection. The device combines automatic temperature monitoring with manual warning activation.</p >
+
+            <figure>
+                <img src="images/how-it-works.jpg" alt="Temperature monitoring and alert operation">
+                <figcaption>Temperature monitoring and alert operation (simulated LED illumination).</figcaption>
+            </figure>
+        </section>
+
+        <section id="remix">
+            <h2>The remix</h2>
+
+            <p>The Temperature Warning Box combines two projects from the Arduino Starter Kit: Spaceship Interface and Love-O-Meter.</p >
+
+            <p>From the Spaceship Interface project, I adapted the interaction between the push button and the LEDs. Instead of using the button as part of a spaceship control panel, I used it to create a manual warning system that activates all three LEDs.</p >
+
+            <p>From the Love-O-Meter project, I adapted the temperature sensor and LED indicators to display different temperature levels. By combining these two projects, I created a device that supports both automatic temperature monitoring and manual warning activation. This remix explores how basic Arduino components can be used to create a practical physical interface for a specific working environment.</p >
+        </section>
+
+        <section id="made">
+            <h2>How it was made</h2>
+
+            <p>I started the project by creating sketches to explore the appearance and structure of the Temperature Warning Box. I considered the placement of the three LEDs and the alert button to make the interface simple and easy to understand.</p >
+
+            <p>Next, I built the circuit using an Arduino, a breadboard, a temperature sensor, three LEDs, resistors, jumper wires, and a push button. I programmed the Arduino to respond to temperature changes and activate the warning lights when the button was pressed.</p >
+
+            <p>During testing, I adjusted the temperature thresholds to make the device easier to demonstrate indoors. This allowed me to observe how the LEDs responded to different temperature readings and manual input.</p >
+
+            <p>After completing the electronic prototype, I designed a wooden enclosure using laser cutting. I added engraved labels to clearly identify the temperature levels and the alert button. The final enclosure gives the device a more organised and professional appearance. Through this process, I learned how electronics, programming, physical fabrication, and interaction design can work together to create a functional prototype.</p >
+
+            <figure>
+                <img src="images/how-it-was-made.jpg" alt="Sketch, Arduino circuit and wooden prototype">
+                <figcaption>From initial sketch to Arduino circuit and final wooden prototype.</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <footer id="source">
+        <p>
+            Designed and built by Grace Qiao.<br>
+            INTD-216, Emily Carr University, Fall 2026.<br>
+            Hand-coded in HTML and CSS.<br>
+            <a href="https://github.com/grace-qiao-png/temperature-warning-box" target="_blank">Source on GitHub</a >
+        </p >
+    </footer>
+
+</body>
+</html>
